@@ -13,9 +13,9 @@
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| - | - | - | - |
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| - | - | - | - | - |
 
 </details>
 <br />
@@ -68,9 +68,9 @@ v1/user/info?
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| email | - | String | Email address |
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| email | Query String | - | String | Email address |
 
 </details>
 <br />
@@ -121,11 +121,11 @@ v1/get_verification?email=test@example.com
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| email | - | String | Email address |
-| password | - | String | Password |
-| verification | - | String | Verification code |
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| email | Query String | - | String | Email address |
+| verification | Query String | - | String | Verification code |
+| password | Post Form | - | String | Password |
 
 </details>
 <br />
@@ -176,10 +176,10 @@ v1/create_user?email=test@test.com&password=123&verification=737475
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| email | - | String | Email address |
-| password | - | String | Password |
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| email | Query String | - | String | Email address |
+| password | Post Form | - | String | Password |
 
 </details>
 <br />
