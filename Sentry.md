@@ -13,9 +13,9 @@
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| url | - | String | The url of the target page|
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| url | Query String | - | String | The url of the target page|
 
 </details>
 <br />
@@ -68,9 +68,9 @@ v1/sentry/request_full_screenshot?url=https://www.google.com/
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| taskId | - | Integer | Task ID |
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| taskId | Query String | - | Integer | Task ID |
 
 </details>
 <br />
@@ -96,13 +96,15 @@ v1/sentry/wait_full_screenshot?taskId=430822103
 <br />
 
 > Success Example  
-> *the task is successfully completed only if the feedbackCode == 1*
+> *the task is successfully completed only if the feedbackCode == 1*  
+> use [get-full-screenshot-image](https://github.com/websentry/WebSentry/wiki/Common#get-full-screenshot-image) to get the raw image
 ``` JSON
 {
     "code": 0,
     "msg": "OK",
     "data": {
         "complete": true,
+        "imageToken": "kWbZG...QwWEF"
 	"feedbackCode": 0,
 	"feedbackMsg": "OK",
     }
@@ -122,49 +124,6 @@ v1/sentry/wait_full_screenshot?taskId=430822103
 
 ***
 
-# Get full screenshot
-> get the full screenshot image
-
-| Method | Path | Auth |
-|:-:|:-:|:-:|
-| GET | v1/sentry/get_full_screenshot | [User](Authentication#user-authentication) |
-
-## Request
-
-<details>
-<summary>
-<b>Request Parameters</b>
-</summary>
-<br />
-
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| taskId | - | Integer | Task ID |
-
-</details>
-<br />
-
-```
-v1/sentry/get_full_screenshot?taskId=430822103
-```
-
-## Response
-
-<details>
-<summary>
-<b>Possible Error Codes</b>
-</summary>
-<br />
-
-| Error Code | Description | Note |
-|:-:|:-:|:-:|
-| -2 | Wrong parameter | - |
-
-</details>
-<br />
-
-***
-
 # Create
 > create a new sentry
 
@@ -180,15 +139,15 @@ v1/sentry/get_full_screenshot?taskId=430822103
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| name | - | String | Name |
-| url | - | String | The url of the target page |
-| x | - | Integer | X coordinate |
-| y | - | Integer | Y coordinate |
-| width | - | Integer | Area width |
-| height | - | Integer | Area height |
-| notification | - | String | Id of the notification method |
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| name | Query String | - | String | Name |
+| url | Query String | - | String | The url of the target page |
+| x | Query String | - | Integer | X coordinate |
+| y | Query String | - | Integer | Y coordinate |
+| width | Query String | - | Integer | Area width |
+| height | Query String | - | Integer | Area height |
+| notification | Query String | - | String | Id of the notification method |
 
 </details>
 <br />
@@ -243,9 +202,9 @@ v1/sentry/create?name=Google Doodle&url=https://www.google.com/&x=233&y=164&widt
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| - | - | - | - |
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| - | - | - | - | - |
 
 </details>
 <br />
