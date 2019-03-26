@@ -6,16 +6,11 @@
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| token | - | String | user token from log_in |  
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| WS-User-Token | Header | - | String | user token from log_in |  
 </details>
 <br />
-
-> Example of calling [v1/user/info](User#info)
-```
-v1/user/info?token=eyJhbGciOiJ......6rY7GEfg-c
-```
 
 ## Response
 <details>
@@ -51,16 +46,16 @@ v1/user/info?token=eyJhbGciOiJ......6rY7GEfg-c
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| sid | - | String | a unique id of the slave |  
-| key | - | String | slave key |  
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| sid | Query String | - | String | a unique id of the slave |  
+| WS-Slave-Key | Header | - | String | slave key |  
 </details>
 <br />
 
 > Example of calling v1/slave/init
 ```
-v1/slave/init?sid=slave001&key=secretslavekey
+v1/slave/init?sid=slave001
 ```
 
 ## Response
