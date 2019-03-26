@@ -13,9 +13,9 @@
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| - | - | - | - |
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| - | - | - | - | - |
 
 </details>
 <br />
@@ -85,10 +85,10 @@ v1/notification/list?
 </summary>
 <br />
 
-| Parameter | Optional | Type | Description |
-|:-:|:-:|:-:|:-:|
-| name | - | String | Name |
-| sckey | - | String | Server chan key |
+| Parameter | Type | Optional | Data Type | Description |
+|:-:|:-:|:-:|:-:|:-:|
+| name | Query String | - | String | Name |
+| sckey | Query String | - | String | Server chan key |
 
 </details>
 <br />
