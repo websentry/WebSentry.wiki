@@ -131,7 +131,7 @@ v1/get_verification?email=test@example.com
 <br />
 
 ```
-v1/create_user?email=test@test.com&password=123&verification=737475
+v1/create_user?email=test@test.com&verification=737475
 ```
 
 ## Response
@@ -185,7 +185,7 @@ v1/create_user?email=test@test.com&password=123&verification=737475
 <br />
 
 ```
-v1/login?email=test@example.com&password=123
+v1/login?email=test@example.com
 ```
 
 ## Response
