@@ -104,9 +104,9 @@ v1/sentry/wait_full_screenshot?taskId=430822103
     "msg": "OK",
     "data": {
         "complete": true,
-        "imageToken": "kWbZG...QwWEF"
+        "imageToken": "kWbZG...QwWEF",
 	"feedbackCode": 0,
-	"feedbackMsg": "OK",
+	"feedbackMsg": "OK"
     }
 }
 ```
